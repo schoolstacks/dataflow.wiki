@@ -2,7 +2,7 @@
 
 ## Overview
 
-Data Flow is a multi-tier application to facilitate the automation of spreadsheet data (CSV/Excel files) conversion into the Ed-Fi ODS API format.  It is .NET C# application and designed to run on Microsoft Azure, Windows Virtual Machines and/or 
+Data Flow is a multi-tier application to facilitate the automation of spreadsheet data (CSV/Excel files) conversion into the Ed-Fi ODS API format.  Data Flow is a .NET C# application and designed to run on Microsoft Azure, Windows Virtual Machines and/or physical machines running Windows Server.
 
 ## Platform
 
