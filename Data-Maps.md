@@ -43,3 +43,33 @@ Below is a sample data map for the [Students Ed-Fi API endpoint](https://apidocs
 }
 ```
 
+## Format
+
+Below are possible configurations for each field:
+
+### static
+
+| Field Name | Value(s) | Purpose  |
+| --- |---| ---|
+| data-type     | string, integer, date-time, boolean | Matches Ed-Fi API data type as provided by Swagger |
+| source      | static       |  Specifies a static field for data submission |
+| value | static value of data to provide API      | Provides a value for data submission |
+
+### column
+
+| Field Name | Value(s) | Purpose  |
+| --- |---| ---|
+| data-type     | string, integer, date-time, boolean | Matches Ed-Fi API data type as provided by Swagger |
+| source      | column       |  Specifies field will obtain information from source data rows |
+| source-column | header column name | Provides a value for data submission |
+| default | static value of data if row is null | Provides a value for data submission |
+
+### lookup-table
+
+| Field Name | Value(s) | Purpose  |
+| --- |---| ---|
+| data-type     | string, integer, date-time, boolean | Matches Ed-Fi API data type as provided by Swagger |
+| source      | lookup-table       |  Specifies field will obtain information from source data and transform it according to a lookup table |
+| source-table | "table" name within lookup configuration | Provides a value for data submission |
+| source-column | header column name | Provides a value for data submission |
+| default | static value of data | Provides a value for data submission |
