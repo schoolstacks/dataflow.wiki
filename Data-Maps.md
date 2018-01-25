@@ -1,5 +1,3 @@
-**Note:  work in progress**
-
 ## Overview
 
 Data Flow uses JSON-based data maps to convert source CSV data to the Ed-Fi API.  Each data map mirrors the Ed-Fi API endpoint payload as described by Swagger/OpenAPI metadata and extends additional attributes for data mapping and transformation.
@@ -47,31 +45,31 @@ Below is a sample data map for the [Students Ed-Fi API endpoint](https://apidocs
 
 ## Format
 
-Below are possible configurations for each field:
+Below are possible configurations for each field within a data map:
 
 ### static
 
 | Field Name | Value(s) | Purpose  |
 | --- |---| ---|
-| data-type     | string, integer, date-time, boolean | Matches Ed-Fi API data type as provided by Swagger |
-| source      | static       |  Specifies a static field for data submission |
-| value | static value of data to provide API      | Provides a value for data submission |
+| data-type     | "string", "integer", "date-time", or "boolean" | Matches Ed-Fi API data type as provided by Swagger |
+| source      | "static"       |  Specifies a static field for data submission |
+| value | [static value] | Provides a value for data submission |
 
 ### column
 
 | Field Name | Value(s) | Purpose  |
 | --- |---| ---|
-| data-type     | string, integer, date-time, boolean | Matches Ed-Fi API data type as provided by Swagger |
-| source      | column       |  Specifies field will obtain information from source data rows |
-| source-column | header column name | Provides a value for data submission |
-| default | static value of data if row is null | Provides a value for data submission |
+| data-type     | "string", "integer", "date-time", or "boolean" | Matches Ed-Fi API data type as provided by Swagger |
+| source      | "column"       |  Specifies field will obtain information directly from source data |
+| source-column | [header column name] | Specifies column name to retrieve data |
+| default | [static value] | Provides value if field is blank within row |
 
 ### lookup-table
 
 | Field Name | Value(s) | Purpose  |
 | --- |---| ---|
-| data-type     | string, integer, date-time, boolean | Matches Ed-Fi API data type as provided by Swagger |
-| source      | lookup-table       |  Specifies field will obtain information from source data and transform it according to a lookup table |
-| source-table | "table" name within lookup configuration | Provides a value for data submission |
-| source-column | header column name | Provides a value for data submission |
-| default | static value of data | Provides a value for data submission |
+| data-type     | "string", "integer", "date-time", or "boolean" | Matches Ed-Fi API data type as provided by Swagger |
+| source      | "lookup-table"       |  Specifies field will obtain information from source data and transform it according to a lookup table |
+| source-table | [group set name within lookup configuration] | Specifies group set from dbo.Lookups table to lookup and replace value |
+| source-column | [header column name] | Specifies column name to retrieve data |
+| default | [static value] | Provides value if field is blank within row |
