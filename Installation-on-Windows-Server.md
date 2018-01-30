@@ -28,17 +28,17 @@ Please define the following settings in App Settings and Connection Strings (fou
 
 | Key | Value |
 | --- | --- |
-| EncryptionKey | <random string of characters> |
+| EncryptionKey | [random string of characters] |
 | FileMode | Local |
-| ShareName | <Local writable directory> |
-| AllowTestCertificates | <true or false depending on environment> |
+| ShareName | [Local writable directory] |
+| AllowTestCertificates | [true or false depending on environment] |
 
 *Connection Strings*
 
 | Key | Value |
 | --- | --- |
-| defaultConnection | Data Source=<server>;Initial Catalog=<database>;Persist Security Info=True;User ID=<user>;Password=<password> |
-| storageConnection | <Local writable directory> |
+| defaultConnection | Data Source=[server];Initial Catalog=[database];Persist Security Info=True;User ID=[user];Password=[password] |
+| storageConnection | [Local writable directory] |
 
 #### 4.) Run the application and configure the first user
 
@@ -50,7 +50,7 @@ The first time the application will run will present the “Register” option b
 
 #### 5.) Configure the application
 
-Next, configure the application by entering your Ed-Fi ODS API server credentials.  The base URL is the API endpoint in the format of https://<url>/api/v2.0/2017.  Enter the API server key and secret.  The Test API Connection will show if the information is correct.  Below that is customization information if you’d like to add your organization’s branding to the dataflow.
+Next, configure the application by entering your Ed-Fi ODS API server credentials.  The base URL is the API endpoint in the format of https://[url]/api/v2.0/2017.  Enter the API server key and secret.  The Test API Connection will show if the information is correct.  Below that is customization information if you’d like to add your organization’s branding to the dataflow.
 
 ![Configure the application](https://dl.dropboxusercontent.com/s/toa58wdh8ljwj95/DataFlow-10.png?dl=1)
 
@@ -60,11 +60,11 @@ Once, configured Data Flow should show a browser with schools configured in the 
 
 #### 6.) Deploy the janitor services
 
-Copy the compiled DataFlow.Server.FileTransport, DataFlow.Server.ReportingCleanup and DataFlow.Server.TransformLoad projects to C:\janitors on the Windows Server.  Edit each service's bin/<release mode>/<janitor name>.config to reference the shared configuration in C:\inetpub\wwwroot\bin.
+Copy the compiled DataFlow.Server.FileTransport, DataFlow.Server.ReportingCleanup and DataFlow.Server.TransformLoad projects to C:\janitors on the Windows Server.  Edit each service's bin/[release mode]/[janitor name].config to reference the shared configuration in C:\inetpub\wwwroot\bin.
 
 #### 7.) Configure the janitors in Task Scheduler
 
-Open Administrative Tools and Task Scheduler.  Use the "Create Task" option to create a scheduled task for each janitor (File Transport, Transform Load and Reporting Cleanup).  Ensure the task can run whether user is logged on or not.  Set a Trigger based on the time schedule each janitor should run (daily, daily with repeat per hour, weekly or monthly).  Set an Action to run the <janitor name>.exe, starting in the \bin directory of the janitor.  Once OK is clicked, set a user to run the scheduled task.
+Open Administrative Tools and Task Scheduler.  Use the "Create Task" option to create a scheduled task for each janitor (File Transport, Transform Load and Reporting Cleanup).  Ensure the task can run whether user is logged on or not.  Set a Trigger based on the time schedule each janitor should run (daily, daily with repeat per hour, weekly or monthly).  Set an Action to run the [janitor name].exe, starting in the \bin directory of the janitor.  Once OK is clicked, set a user to run the scheduled task.
 
 ![Data browser](https://dl.dropboxusercontent.com/s/ilqujpafeltftfr/dataflow-local-4.png?dl=0)
 

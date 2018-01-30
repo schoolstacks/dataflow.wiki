@@ -26,17 +26,17 @@ Data Flow in Azure mode will use a common configuration as defined in Applicatio
 
 | Key | Value |
 | --- | --- |
-| EncryptionKey | <random string of characters> |
+| EncryptionKey | [random string of characters] |
 | FileMode | Azure |
-| ShareName | <Share name created in step #2> |
-| AllowTestCertificates | <true or false depending on environment> |
+| ShareName | [Share name created in step #2] |
+| AllowTestCertificates | [true or false depending on environment] |
 
 *Connection Strings*
 
 | Key | Value |
 | --- | --- |
-| defaultConnection | Data Source=<server>;Initial Catalog=<database>;Persist Security Info=True;User ID=<user>;Password=<password> |
-| storageConnection | <string from Azure Storage Account created above> |
+| defaultConnection | Data Source=[server];Initial Catalog=[database];Persist Security Info=True;User ID=[user];Password=[password] |
+| storageConnection | [string from Azure Storage Account created above] |
 
 ![Azure Application Settings](https://dl.dropboxusercontent.com/s/3euorb3je99o9uz/DataFlow-04.png?dl=1)
 
@@ -66,7 +66,7 @@ The first time the application will run will present the “Register” option b
 
 #### 7.) Configure the application
 
-Next, configure the application by entering your Ed-Fi ODS API server credentials.  The base URL is the API endpoint in the format of https://<url>/api/v2.0/2017.  Enter the API server key and secret.  The Test API Connection will show if the information is correct.  Below that is customization information if you’d like to add your organization’s branding to the dataflow.
+Next, configure the application by entering your Ed-Fi ODS API server credentials.  The base URL is the API endpoint in the format of https://[url]/api/v2.0/2017.  Enter the API server key and secret.  The Test API Connection will show if the information is correct.  Below that is customization information if you’d like to add your organization’s branding to the dataflow.
 
 ![Configure the application](https://dl.dropboxusercontent.com/s/toa58wdh8ljwj95/DataFlow-10.png?dl=1)
 
