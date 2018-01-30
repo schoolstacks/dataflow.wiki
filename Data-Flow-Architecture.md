@@ -29,3 +29,5 @@ Data Flow contains a C# ASP.NET administration panel to manage the various funct
 * View and control job status information for configured data agents.
 * View roster and assessment data stored within the Ed-Fi ODS API.
 
+![Data Flow Key Concepts](https://dl.dropboxusercontent.com/s/a7b0z7ox826uujz/dataflow-key-concepts.png?dl=0)
+
