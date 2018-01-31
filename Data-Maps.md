@@ -75,3 +75,7 @@ Below are possible configurations for each field within a data map:
 | source-table | [group set name within lookup configuration] | Specifies group set from dbo.Lookups table to lookup and replace value |
 | source-column | [header column name] | Specifies column name to retrieve data |
 | default | [static value] | Provides value if field is blank within row |
+
+### Required fields
+
+Source data files may provide data in various columns depending on the types of measurements taken.  The `_required` attribute defines column header names that must have data present before processing the block.  If data is null or blank in a `_required` block, the block will not be sent to the Ed-Fi ODS API.  This allows for a file with many indicators to process only the present values for that row.
